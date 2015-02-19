@@ -50,8 +50,9 @@ Mixed volumes are an essential step in solving sparse polynomial systems.
 Polyhedral methods are used in tropical algebraic geometry, a relatively
 new and exciting area of mathematics.
 
-Language: Ada
-Prerequisites: interest in refactoring code, high level parallel programming,
+**Language**: Ada
+
+**Prerequisites**: interest in refactoring code, high level parallel programming,
   and a taste for advanced mathematics.
 
 # 3. parameter homotopies in phcpy
@@ -73,5 +74,6 @@ are known as bifurcation points.  One of the scripts we aim to develop
 is to conduct a systematic random walk in the parameter space in search
 for singular solutions, or to maximize the number of real solutions.
 
-Language: Python and familiarity with databases
-Prerequisites: interest in applied mathematics and modeling
+**Language**: Python and familiarity with databases
+
+**Prerequisites**: interest in applied mathematics and modeling
